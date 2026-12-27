@@ -1,6 +1,6 @@
 # Wireless Sensor Network — Environmental Fire Alert Prototype
 
-A collaborative Wireless Sensor Networks final project at Universitat Pompeu Fabra (UPF), combining embedded sensing, low-power wireless communication, local alert logic and a web monitoring dashboard.
+A collaborative Wireless Sensor Networks project, combining embedded sensing, low-power wireless communication, local alert logic and a web monitoring dashboard.
 
 This academic proof-of-concept explores environmental monitoring with an Arduino UNO and two Zolertia RE-Mote devices. It demonstrates how local sensor readings and application-level commands can be exchanged over a low-power wireless network.
 
@@ -64,6 +64,4 @@ The report documents prototype-level tests and nominal energy estimates; these a
 
 ## Academic context
 
-This project was developed collaboratively as a free-choice final project for the Wireless Sensor Networks course. The original software is from the team's public repository, [FireAlarmSys](https://github.com/u236098/FireAlarmSys), with original code and documentation preserved. The report and Wokwi resources are included as complementary project evidence. The supplied source files have not been edited.
-
-Python syntax was checked, but the dashboard was not run to completion in the preparation environment because pyserial was unavailable. The Arduino and Contiki-NG firmware, Wokwi simulation and physical system have not been independently retested.
+This project was developed collaboratively as a free-choice final project for the Wireless Sensor Networks course. The original software is from the team's public repository, [FireAlarmSys](https://github.com/u236098/FireAlarmSys), with original code and documentation preserved. The report and Wokwi resources are included as complementary project evidence.
