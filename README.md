@@ -4,6 +4,10 @@ A collaborative Wireless Sensor Networks project, combining embedded sensing, lo
 
 This academic proof-of-concept explores environmental monitoring with an Arduino UNO and two Zolertia RE-Mote devices. It demonstrates how local sensor readings and application-level commands can be exchanged over a low-power wireless network.
 
+## Project Demonstration
+
+[Watch the full prototype demonstration](PEGA_AQUI_EL_ENLACE)
+
 ## Project architecture
 
 ```mermaid
