@@ -6,7 +6,7 @@ This academic proof-of-concept explores environmental monitoring with an Arduino
 
 ## Project Demonstration
 
-[Watch the full prototype demonstration](PEGA_AQUI_EL_ENLACE)
+[Watch the full prototype demonstration](https://github.com/annavilacis/wireless-sensor-network-fire-alert/releases/tag/v1.0-demo)
 
 ## Project architecture
 
